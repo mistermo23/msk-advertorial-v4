@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victoria's Secret Models Have a Self-Tanner in Their Bathroom | MSK Labs</title>
+  <meta name="description" content="The woman who used to do their spray tans stopped booking clients. Here is why." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --ivory: #F9F6F0; --gold: #B89B6E; --gold-light: #D4B896; --gold-dark: #8C7350; --charcoal: #2A2319; --mid: #5C5040; --text: #3A3020; --column: 720px; }
+    html { scroll-behavior: smooth; }
+    body { background-color: var(--ivory); color: var(--text); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 19px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    #progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light)); z-index: 9999; transition: width 0.1s linear; }
+    .top-bar { position: sticky; top: 0; z-index: 999; background: rgba(249,246,240,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(184,155,110,0.2); padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .top-bar-logo { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--charcoal); }
+    .top-bar-cta { display: inline-block; background: var(--gold); color: #fff; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none; padding: 9px 20px; border-radius: 2px; transition: background 0.2s; }
+    .top-bar-cta:hover { background: var(--gold-dark); }
+    .article-wrap { max-width: var(--column); margin: 0 auto; padding: 0 24px 120px; }
+    .article-header { padding: 60px 0 40px; text-align: left; }
+    .category-tag { font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
+    .article-headline { font-family: 'Cormorant Garamond', serif; font-size: 64px; font-weight: 700; line-height: 1.08; color: var(--charcoal); letter-spacing: -0.02em; margin-bottom: 20px; }
+    .article-subheadline { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; font-weight: 400; color: var(--mid); line-height: 1.5; margin-bottom: 28px; }
+    .article-byline { display: flex; align-items: center; gap: 14px; padding: 18px 0; border-top: 1px solid rgba(184,155,110,0.3); border-bottom: 1px solid rgba(184,155,110,0.3); margin-bottom: 40px; }
+    .byline-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-light), var(--gold)); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; color: #fff; flex-shrink: 0; }
+    .byline-text { font-family: 'Jost', sans-serif; font-size: 13px; color: var(--mid); }
+    .byline-text strong { display: block; color: var(--charcoal); font-weight: 600; font-size: 14px; letter-spacing: 0.02em; }
+    .img-placeholder { width: 100%; background: rgba(184,155,110,0.06); border: 2px dashed var(--gold); border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; color: var(--gold-dark); font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+    .img-placeholder .icon { font-size: 28px; opacity: 0.5; }
+    .img-placeholder-hero { height: 420px; margin-bottom: 48px; }
+    .img-placeholder-mid { height: 300px; margin: 36px 0; }
+    .img-placeholder-sm { height: 220px; margin: 28px 0; }
+    .article-body p { margin-bottom: 22px; font-size: 19px; line-height: 1.78; color: var(--text); }
+    .article-body p.lead { font-size: 22px; font-weight: 500; line-height: 1.65; color: var(--charcoal); }
+    .article-body p.pull { font-size: 26px; font-style: italic; font-weight: 500; line-height: 1.5; color: var(--gold-dark); padding: 24px 0; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); margin: 36px 0; text-align: center; }
+    .article-body h2 { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 700; color: var(--charcoal); line-height: 1.2; margin: 44px 0 18px; letter-spacing: -0.01em; }
+    .section-divider { width: 60px; height: 2px; background: var(--gold); margin: 44px 0; }
+    .inline-cta { background: linear-gradient(135deg, #F5EFE4, #EDE3D0); border: 1px solid rgba(184,155,110,0.4); border-radius: 6px; padding: 36px 40px; text-align: center; margin: 44px 0; }
+    .inline-cta .cta-label { font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .inline-cta .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--charcoal); line-height: 1.25; margin-bottom: 8px; }
+    .inline-cta .cta-sub { font-family: 'Cormorant Garamond', serif; font-size: 16px; font-style: italic; color: var(--mid); margin-bottom: 22px; }
+    .inline-cta .cta-price { font-family: 'Jost', sans-serif; font-size: 13px; color: var(--mid); margin-bottom: 18px; letter-spacing: 0.05em; }
+    .cta-btn { display: inline-block; background: var(--gold); color: #fff; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; padding: 14px 36px; border-radius: 2px; transition: background 0.2s, transform 0.15s; }
+    .cta-btn:hover { background: var(--gold-dark); transform: translateY(-1px); }
+    .cta-guarantee { font-family: 'Jost', sans-serif; font-size: 11px; color: var(--mid); margin-top: 12px; letter-spacing: 0.05em; }
+    .proof-badge-strip { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; padding: 24px 0; margin: 44px 0; border-top: 1px solid rgba(184,155,110,0.3); border-bottom: 1px solid rgba(184,155,110,0.3); }
+    .badge-item { font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dark); padding: 6px 20px; position: relative; }
+    .badge-item:not(:last-child)::after { content: '·'; position: absolute; right: 0; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 16px; }
+    .testimonial-block { margin: 36px 0; }
+    .testimonial { background: rgba(184,155,110,0.07); border-left: 3px solid var(--gold); padding: 24px 28px; margin-bottom: 20px; border-radius: 0 4px 4px 0; }
+    .testimonial p { font-size: 18px !important; font-style: italic; color: var(--charcoal) !important; margin-bottom: 10px !important; }
+    .testimonial .reviewer { font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+    .testimonial .stars { color: var(--gold); font-size: 14px; letter-spacing: 2px; margin-bottom: 8px; }
+    .hard-close { background: var(--charcoal); color: var(--ivory); padding: 56px 52px; border-radius: 6px; text-align: center; margin: 56px 0; }
+    .hard-close .close-label { font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 20px; }
+    .hard-close h2 { font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 700; color: #fff; line-height: 1.15; margin-bottom: 16px; letter-spacing: -0.01em; }
+    .hard-close p { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-style: italic; color: rgba(255,255,255,0.75); margin-bottom: 32px; line-height: 1.6; }
+    .hard-close .close-price { font-family: 'Jost', sans-serif; font-size: 14px; color: var(--gold-light); letter-spacing: 0.08em; margin-bottom: 20px; }
+    .hard-close .cta-btn { background: var(--gold); font-size: 14px; padding: 16px 44px; }
+    .hard-close .close-guarantee { font-family: 'Jost', sans-serif; font-size: 11px; color: rgba(255,255,255,0.45); margin-top: 16px; letter-spacing: 0.05em; }
+    .mechanism-list { list-style: none; margin: 20px 0 28px; padding: 0; }
+    .mechanism-list li { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid rgba(184,155,110,0.15); }
+    .mechanism-list li:last-child { border-bottom: none; }
+    .mechanism-list .mech-icon { width: 28px; height: 28px; background: var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px; }
+    .mechanism-list .mech-icon svg { width: 14px; height: 14px; fill: #fff; }
+    .mechanism-list .mech-content strong { display: block; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--charcoal); margin-bottom: 4px; }
+    .mechanism-list .mech-content p { font-size: 17px !important; margin-bottom: 0 !important; }
+    .day-timeline { margin: 28px 0; }
+    .day-item { display: flex; gap: 20px; margin-bottom: 24px; }
+    .day-marker { text-align: center; flex-shrink: 0; width: 56px; }
+    .day-label { font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); display: block; }
+    .day-num { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 700; color: var(--charcoal); line-height: 1; display: block; }
+    .day-content { padding-top: 6px; border-left: 1px solid rgba(184,155,110,0.3); padding-left: 20px; }
+    .day-content strong { display: block; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; color: var(--charcoal); margin-bottom: 4px; letter-spacing: 0.05em; }
+    .day-content p { font-size: 17px !important; margin-bottom: 0 !important; }
+    .article-footer { padding: 40px 0 0; border-top: 1px solid rgba(184,155,110,0.3); text-align: center; }
+    .article-footer .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--charcoal); margin-bottom: 12px; }
+    .article-footer p { font-family: 'Jost', sans-serif; font-size: 12px; color: var(--mid); line-height: 1.6; margin-bottom: 8px; }
+    .article-footer a { color: var(--gold); text-decoration: none; }
+    .mobile-sticky-cta { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 9998; background: rgba(42,35,25,0.97); backdrop-filter: blur(8px); padding: 14px 20px; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(184,155,110,0.3); }
+    .mobile-sticky-cta .sticky-copy { flex: 1; }
+    .mobile-sticky-cta .sticky-title { font-family: 'Cormorant Garamond', serif; font-size: 15px; font-weight: 600; color: #fff; line-height: 1.3; }
+    .mobile-sticky-cta .sticky-price { font-family: 'Jost', sans-serif; font-size: 11px; color: var(--gold-light); letter-spacing: 0.05em; }
+    .mobile-sticky-cta .cta-btn { font-size: 11px; padding: 12px 20px; white-space: nowrap; }
+    @media (max-width: 768px) { .article-headline { font-size: 40px; } .article-header { padding: 40px 0 28px; } .img-placeholder-hero { height: 260px; } .img-placeholder-mid { height: 200px; } .img-placeholder-sm { height: 160px; } .inline-cta { padding: 28px 24px; } .inline-cta .cta-headline { font-size: 24px; } .hard-close { padding: 40px 28px; } .hard-close h2 { font-size: 28px; } .mobile-sticky-cta { display: flex; } .article-wrap { padding-bottom: 90px; } .badge-item { padding: 4px 12px; font-size: 10px; } }
+    @media (max-width: 480px) { .article-headline { font-size: 32px; } .article-body p { font-size: 17px; } .article-body p.lead { font-size: 19px; } .article-body p.pull { font-size: 22px; } .article-body h2 { font-size: 26px; } .top-bar-logo { font-size: 14px; } }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <header class="top-bar">
+    <div class="top-bar-logo">MSK Labs</div>
+    <a href="https://msklabs.com/products/the-night-affair" class="top-bar-cta" rel="noopener">Try The Night Affair. $40</a>
+  </header>
+  <main class="article-wrap">
+    <header class="article-header">
+      <div class="category-tag">Beauty Intelligence · Insider Reveal</div>
+      <h1 class="article-headline">Victoria's Secret Models Have a Self-Tanner in Their Bathroom. Here's the One They Actually Use.</h1>
+      <p class="article-subheadline">The woman who used to do their spray tans stopped booking clients. Here is why.</p>
+      <div class="article-byline">
+        <div class="byline-avatar">M</div>
+        <div class="byline-text"><strong>By Mishel, Founder of MSK Labs</strong>Former Victoria's Secret Spray Tan Artist · 15 Years in the Industry</div>
+      </div>
+    </header>
+    <div class="img-placeholder img-placeholder-hero"><span class="icon">&#9672;</span>IMAGE 1: Hero — Mishel backstage / VS runway atmosphere. Warm gold tones.</div>
+    <article class="article-body">
+      <p class="lead">Every woman who has ever wondered how Victoria's Secret models get that tan glow assumes the answer involves professionals. A spray tan artist. A booth. Something expensive that most people cannot access.</p>
+      <p>That assumption is almost correct.</p>
+      <p>For fifteen years, I was the spray tan artist. I worked backstage at the Victoria's Secret Fashion Show. I did tans on the models everyone has a poster of. I watched what they complained about, what they asked me for, what they wished existed.</p>
+      <p>And three years ago I stopped taking appointments.</p>
+      <p>Here is what they have in their bathrooms now.</p>
+      <div class="section-divider"></div>
+      <p>The idea that a runway-worthy tan requires a professional has been the operating assumption of the beauty industry for decades. And like most assumptions in beauty, it was built to serve the people charging for access to that secret. An appointment at a good spray tan studio in New York runs $80 to $150, minimum. The kind of tan I was doing backstage? That was not on a public menu.</p>
+      <p>So women made peace with the idea that what they saw on the runway was simply not available to them at home. The self-tanners on drugstore shelves were orange. The mousse formulas were streaky. The gradual lotions took forever. The professional result existed in a different category entirely, and the category divide felt permanent.</p>
+      <p>It was not permanent.</p>
+      <div class="section-divider"></div>
+      <h2>Here is what they actually have in their bathroom now.</h2>
+      <p>It is not a spray tan appointment. It is not a $300 serum. It is a $40 overnight mask.</p>
+      <p class="pull">"She stopped booking clients three years ago. Not because the business dried up. Because she had finished making something better."</p>
+      <div class="section-divider"></div>
+      <h2>Who made it. And why she stopped taking appointments.</h2>
+      <p>My name is Mishel. I spent fifteen years as one of the most sought-after spray tan artists in the country. I worked the Victoria's Secret Fashion Show. I worked editorial shoots. I worked with actresses before award seasons, models before campaigns, brides before the most photographed day of their lives.</p>
+      <p>I was good at what I did. But I was also watching, every single time. Watching the skin react. Watching what faded gracefully and what went patchy. Watching what the models asked about afterward, how they maintained the color between shoots, what they were actually using at home versus what they publicly endorsed.</p>
+    </article>
+    <div class="img-placeholder img-placeholder-mid"><span class="icon">&#9672;</span>IMAGE 2: Mishel backstage, portrait. Behind-the-scenes atmosphere.</div>
+    <article class="article-body">
+      <p>The honest answer: the gap between what I could do with a professional gun and a great formulation in a controlled environment, and what they could replicate at home, was real. Every client knew it. And so did I.</p>
+      <p>So I stopped booking. Not because the demand went away. Not because I burned out. I stopped because I had spent three years building something that closed the gap. Something I could ship to someone's door for forty dollars that would give them the result they were paying me $150 to achieve.</p>
+      <p>That something is The Night Affair.</p>
+    </article>
+    <div class="inline-cta">
+      <div class="cta-label">The Night Affair by MSK Labs</div>
+      <div class="cta-headline">The overnight mask that replaced the appointment.</div>
+      <div class="cta-sub">Apply before bed. Wake up with a professional-quality glow.</div>
+      <div class="cta-price">$40 · Free shipping · 30-day guarantee</div>
+      <a href="https://msklabs.com/products/the-night-affair" class="cta-btn" rel="noopener">Try The Night Affair</a>
+      <div class="cta-guarantee">Over 10,000 five-star reviews · As seen in Oprah Daily and Allure</div>
+    </div>
+    <article class="article-body">
+      <h2>Why the spray tan appointment was never actually the answer.</h2>
+      <p>Here is what nobody in the beauty industry will tell you: even the models had complaints. Even backstage, with the best equipment and the best technique and the best formulations I could source professionally, there were realities about spray tan chemistry that no amount of skill could fully solve.</p>
+      <p>DHA, the active tanning compound in every spray tan and every self-tanner on the market, is a dehydrating agent. It works by reacting with amino acids on the surface of your skin to create a temporary pigment. The reaction is real. The color is real. But the process strips moisture as it works. After a spray tan, your skin is dryer than it was before. Not visibly, not catastrophically. But the skin knows.</p>
+      <p>The models noticed it. They asked me constantly for recommendations to combat the dryness, the faint texture that appeared on elbows and knees after a few days, the way the tan faded unevenly because their skin was already compromised going into the appointment.</p>
+      <p>What I was watching for, every time, was what happened to the skin underneath the color. Because the color always fades. What it leaves behind is what tells you whether a product is actually working for your skin or just working on the surface of it.</p>
+      <p>Most products only work on the surface. That is the difference.</p>
+    </article>
+    <div class="img-placeholder img-placeholder-mid"><span class="icon">&#9672;</span>IMAGE 3: Product texture / formulation close-up. Warm studio light.</div>
+    <article class="article-body">
+      <div class="section-divider"></div>
+      <h2>Why The Night Affair is different. The actual science, for a smart reader.</h2>
+      <p>Most self-tanners use a single active: DHA alone. DHA is fast-acting and gives you color within hours. It is also unstable. It fades unevenly, it develops differently depending on skin hydration, and on drier or more textured skin it goes patchy because it has nowhere to grip except in the deepest crevices of your skin.</p>
+      <p>The Night Affair uses a dual-active system. Here is what that means.</p>
+      <ul class="mechanism-list">
+        <li><div class="mech-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div><div class="mech-content"><strong>DHA + Erythrulose: The Dual Active System</strong><p>DHA gives you fast initial color. Erythrulose is a slower-acting ketose sugar that develops over 24 to 48 hours, layering deeper and binding more evenly to the skin surface. The combination produces a color that develops gradually, fades evenly, and is dramatically less prone to the patchiness that makes most self-tanners look amateur.</p></div></li>
+        <li><div class="mech-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div><div class="mech-content"><strong>Niacinamide: The Skin Barrier Investment</strong><p>Niacinamide (Vitamin B3) does what DHA cannot. While the tanning actives work on the surface, niacinamide works underneath: strengthening the skin barrier, evening skin tone, and minimizing the appearance of pores and texture. Most self-tanners leave your skin worse. The Night Affair leaves it better.</p></div></li>
+        <li><div class="mech-icon"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div><div class="mech-content"><strong>Squalane: The Moisture Lock</strong><p>Squalane is a lightweight, non-comedogenic oil that mimics the skin's own sebum. It counteracts the dehydrating effect of DHA directly, so the color develops in a hydrated environment. The result: even distribution, no dry patches, no transfer on sheets. You wake up to color that looks like it belongs on your skin because it developed in skin that was not stripped dry during the process.</p></div></li>
+      </ul>
+      <p>The formula is patent pending. It was not built in a night. It took three years of reformulation to get the balance right between active concentration, delivery vehicle, and skin-supportive ingredients. I know the difference between a formula that colors skin and a formula that cares for it. This is the second kind.</p>
+      <p class="pull">"The color always fades. What it leaves behind is what tells you whether a product is working for your skin or just on the surface of it."</p>
+    </article>
+    <div class="inline-cta">
+      <div class="cta-label">Patent-Pending Formula</div>
+      <div class="cta-headline">DHA. Erythrulose. Niacinamide. Squalane.</div>
+      <div class="cta-sub">The only overnight mask built to tan and treat simultaneously.</div>
+      <div class="cta-price">$40 · Free shipping on orders over $50 · 30-day guarantee</div>
+      <a href="https://msklabs.com/products/the-night-affair" class="cta-btn" rel="noopener">Get The Night Affair</a>
+      <div class="cta-guarantee">Derm tested · Suitable for sensitive skin</div>
+    </div>
+    <article class="article-body">
+      <h2>The Night Affair. What to expect, day by day.</h2>
+      <p>Here is how it works. You apply The Night Affair like a mask before bed. A thin, even layer over clean, dry skin. It absorbs quickly. There is no strong scent, no sticky texture, no waiting in place while it dries. You go to sleep.</p>
+      <div class="day-timeline">
+        <div class="day-item"><div class="day-marker"><span class="day-label">Day</span><span class="day-num">1</span></div><div class="day-content"><strong>First Morning</strong><p>You wake up to a subtle, natural warmth. Not orange. Not theatrical. A glow that reads like you spent a long weekend somewhere with good light. Most people notice it and assume it is your skin having a good day. That is the point.</p></div></div>
+        <div class="day-item"><div class="day-marker"><span class="day-label">Day</span><span class="day-num">2</span></div><div class="day-content"><strong>Erythrulose Deepens</strong><p>The erythrulose layer has had time to fully develop. The color deepens slightly and becomes more uniform. Any unevenness from Day 1 has smoothed out. This is the tone most women want to maintain.</p></div></div>
+        <div class="day-item"><div class="day-marker"><span class="day-label">Day</span><span class="day-num">3-4</span></div><div class="day-content"><strong>Peak Color</strong><p>Your skin is at its warmest. The niacinamide has been working underneath the color: your pores look smaller, your tone is more even, and your skin is more hydrated than it was before you started. This is not incidental. It was designed this way.</p></div></div>
+        <div class="day-item"><div class="day-marker"><span class="day-label">Day</span><span class="day-num">5</span></div><div class="day-content"><strong>Graceful Fade</strong><p>The color begins to fade evenly and naturally. No patchiness. No tide marks. No orange undertones on elbows. Most women reapply on Night 5 to maintain their level. Others let it fade completely and start fresh the following week.</p></div></div>
+      </div>
+      <p>No transfer on sheets. No orange color. No appointment required.</p>
+    </article>
+    <div class="img-placeholder img-placeholder-mid"><span class="icon">&#9672;</span>IMAGE 4: The Night Affair product, styled. Bedside table setup. Warm ambient light.</div>
+    <article class="article-body">
+      <div class="section-divider"></div>
+      <h2>The proof. Because you should not take anyone's word for it.</h2>
+      <div class="img-placeholder img-placeholder-mid"><span class="icon">&#9672;</span>IMAGE 5: Before/After comparison — real customer results.</div>
+      <div class="proof-badge-strip">
+        <div class="badge-item">Oprah Award</div>
+        <div class="badge-item">Allure</div>
+        <div class="badge-item">Derm Tested</div>
+        <div class="badge-item">Patent Pending</div>
+      </div>
+      <p>The Night Affair has been recognized by Oprah Daily as one of the year's best beauty finds. Allure covered it. It is dermatologist tested. The formula is patent pending. Those are third-party validations, and they matter.</p>
+      <p>Here is what matters more.</p>
+      <div class="testimonial-block">
+        <div class="testimonial"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"I have tried every self-tanner on the market for the past decade. I am a redhead with extremely pale, sensitive skin. Orange is my default. I applied The Night Affair on a Tuesday night expecting nothing. Wednesday morning I looked in the mirror and genuinely did not recognize my own arms. A warm, even, believable tan. No patches. No smell. My husband asked if I had been out in the sun. I have been inside for three weeks. I will never try another self-tanner."</p><div class="reviewer">Sarah K. · Verified Buyer</div></div>
+        <div class="testimonial"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"The thing that gets me is that my skin actually looks better after I use it. Like, the tan is great, but my skin texture has improved and my pores look smaller. I thought I was imagining it until my aesthetician asked what I had changed in my routine. I told her about the mask and she looked it up on the spot. That was three months ago. She is now recommending it to all of her clients."</p><div class="reviewer">Jessica M. · Verified Buyer</div></div>
+      </div>
+      <div class="img-placeholder img-placeholder-sm"><span class="icon">&#9672;</span>IMAGE 6: Lifestyle — woman with glowing skin, natural setting. Morning light.</div>
+    </article>
+    <div class="inline-cta">
+      <div class="cta-label">Join 10,000+ Five-Star Reviews</div>
+      <div class="cta-headline">Oprah Award. Allure. Derm Tested.</div>
+      <div class="cta-sub">The overnight mask that beauty editors and real women both love.</div>
+      <div class="cta-price">$40 · Free shipping · 30-day money-back guarantee</div>
+      <a href="https://msklabs.com/products/the-night-affair" class="cta-btn" rel="noopener">Try The Night Affair</a>
+      <div class="cta-guarantee">Results visible in one night or your money back</div>
+    </div>
+    <div class="img-placeholder img-placeholder-sm"><span class="icon">&#9672;</span>IMAGE 7: Mishel with product, direct gaze. Studio portrait. Clean.</div>
+    <div class="hard-close">
+      <div class="close-label">The Night Affair by MSK Labs</div>
+      <h2>The woman who used to do their spray tans stopped doing appointments. Now she ships this to your door instead.</h2>
+      <p>Fifteen years. Backstage at the Victoria's Secret Fashion Show. The models, the secrets, the complaints. The gap between what professional tanning could do and what any product on the market could replicate at home. She spent three years closing that gap. The appointment is no longer the answer. It ships for forty dollars.</p>
+      <div class="close-price">$40 · Free Shipping · 30-Day Guarantee</div>
+      <a href="https://msklabs.com/products/the-night-affair" class="cta-btn" rel="noopener">Get The Night Affair Today</a>
+      <div class="close-guarantee">Results visible overnight. 30-day money-back guarantee. No questions asked.</div>
+    </div>
+    <footer class="article-footer">
+      <div class="footer-logo">MSK Labs</div>
+      <p>Founded by Mishel. Built for women who are done settling for less than what they know is possible.</p>
+      <p><a href="https://msklabs.com">msklabs.com</a> · <a href="https://msklabs.com/pages/privacy-policy">Privacy Policy</a> · <a href="https://msklabs.com/pages/terms-of-service">Terms</a></p>
+      <p style="margin-top: 16px; font-size: 11px; color: #9a8e7a;">This page contains the personal experience and professional expertise of Mishel, founder of MSK Labs. Individual results may vary. The Night Affair has not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+    </footer>
+  </main>
+  <div class="mobile-sticky-cta">
+    <div class="sticky-copy">
+      <div class="sticky-title">The Night Affair</div>
+      <div class="sticky-price">$40 · Free Shipping</div>
+    </div>
+    <a href="https://msklabs.com/products/the-night-affair" class="cta-btn" rel="noopener">Try It Now</a>
+  </div>
+  <script>
+    (function () {
+      var bar = document.getElementById('progress-bar');
+      function updateProgress() {
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        bar.style.width = Math.min(pct, 100) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
